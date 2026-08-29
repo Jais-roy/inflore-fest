@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>INFLORÉ '26 — Fest Day Companion</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#08090a;color:#f5f0e7;font-family:Arial,sans-serif}header{height:70px;border-bottom:1px solid #393229;background:#090a0b;display:flex;align-items:center;padding:0 6%;gap:20px;position:sticky;top:0;z-index:5}.logo{margin-right:auto;color:#d7a63e;font:700 21px Georgia;letter-spacing:3px;cursor:pointer}.logo small{display:block;color:#888;font:8px Arial;letter-spacing:2px;margin-top:3px}nav{display:flex;gap:18px;font-size:9px;font-weight:bold;letter-spacing:1px}nav span{cursor:pointer}nav span:hover{color:#d7a63e}.staff{border:1px solid #d7a63e;border-radius:10px;background:none;color:#d7a63e;padding:10px 14px;font-size:9px;font-weight:bold;cursor:pointer}.hero{min-height:420px;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 70% 40%,#d7a63e20,transparent 35%),linear-gradient(#14191a,#08090a);padding:40px 20px}.ey{color:#d7a63e;font-size:9px;letter-spacing:3px;font-weight:bold}.hero h1{font:700 clamp(60px,10vw,108px) Georgia;margin:20px 0}.hero p{color:#aaa;font-size:17px}.red{width:90px;height:4px;background:#df352f;margin:24px auto}.btn{background:#df352f;color:#fff;border:0;border-radius:10px;padding:14px 22px;font-size:10px;font-weight:bold;cursor:pointer}.wrap{max-width:1400px;margin:auto;padding:0 6%}section{padding:48px 0}h2{font:700 40px Georgia;margin:8px 0}.muted{color:#999;line-height:1.6}.head{display:flex;justify-content:space-between;align-items:end;margin-bottom:24px}
+.sponsor{background:#111314;border:1px solid #393229;border-radius:26px;overflow:hidden}.bars{display:flex;gap:5px;padding:13px 15px 0}.bar{height:3px;flex:1;background:#393229;overflow:hidden}.bar i{display:block;height:100%;width:0;background:#d7a63e}.bar.active i{animation:fill 4s linear forwards}.bar.done i{width:100%}@keyframes fill{to{width:100%}}.slide{display:none;min-height:300px;padding:28px;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.slide.active{display:grid}.ad{height:235px;border:1px dashed #635b4e;border-radius:20px;display:grid;place-items:center;text-align:center;background:#151718}.ad strong{display:block;font:700 32px Georgia;color:#d7a63e}.ad span{display:block;color:#888;font-size:9px;letter-spacing:2px;margin-top:8px}.slide h3{font:700 32px Georgia;margin:12px 0}.slide p{color:#999;line-height:1.6;font-size:12px}.offer{color:#d7a63e;font-size:10px;font-weight:bold}.snav{display:flex;justify-content:space-between;padding:13px 16px;color:#888;font-size:9px}.snav button{background:none;border:0;color:#d7a63e;font-weight:bold;cursor:pointer}
+.quick{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.quick button{min-height:145px;text-align:left;padding:24px;background:#151718;color:#fff;border:1px solid #393229;border-radius:22px;cursor:pointer}.quick button:hover{border-color:#d7a63e}.quick b{color:#d7a63e;font-size:9px}.quick h3{font:700 25px Georgia;margin:17px 0 7px}.quick p{font-size:11px;color:#999}.livegrid{display:grid;grid-template-columns:1.3fr .7fr;gap:15px}.live,.next,.event,.food,.update,.result{background:#151718;border:1px solid #393229;border-radius:22px}.live{padding:28px;border-left:5px solid #2db66e}.live h3{font:700 35px Georgia;margin:17px 0}.green{color:#2db66e;font-size:10px;font-weight:bold;letter-spacing:2px}.nextstack{display:grid;gap:15px}.next{padding:22px}.next h3,.food h3,.result h3{font:700 23px Georgia}.gold{color:#d7a63e;font-weight:bold;font-size:12px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.stat{padding:25px;background:#151718;border:1px solid #393229;border-radius:20px}.stat strong{display:block;font:700 34px Georgia;color:#d7a63e}.stat span{display:block;margin-top:7px;color:#aaa;font-size:10px;letter-spacing:1.5px;font-weight:bold}.events{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.event{padding:22px;min-height:175px;position:relative;cursor:pointer}.event:hover{border-color:#d7a63e}.event h3{font:700 23px Georgia;margin:18px 0 8px}.event p{color:#999;font-size:11px}.view{position:absolute;right:18px;bottom:17px;color:#d7a63e;font-size:9px;font-weight:bold}.search{width:100%;padding:14px;background:#111;color:#fff;border:1px solid #393229;border-radius:12px;margin:18px 0}.info{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:28px 0}.info div{background:#151718;border:1px solid #393229;border-radius:16px;padding:20px}.info label,.row label{display:block;color:#85817b;font-size:8px;letter-spacing:2px;margin-bottom:7px}.rounds{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.round{background:#151718;border:1px solid #393229;border-radius:20px;padding:23px;position:relative}.round:before{content:"";position:absolute;left:0;top:0;width:4px;height:100%;background:#d7a63e}.row{display:grid;grid-template-columns:80px 1fr;padding:9px 0;border-bottom:1px solid #292622}.row span{font-size:12px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.food,.result,.update{padding:22px}.open{color:#2db66e;font-size:9px;font-weight:bold}.mapbox{min-height:400px;display:grid;place-items:center;background:#151718;border:1px solid #393229;border-radius:22px}.map{width:80%;height:290px;border-radius:22px;background:#111718;border:1px solid #51483c;position:relative}.pin{position:absolute;width:18px;height:18px;border-radius:50%;background:#df352f;border:3px solid white}.p1{left:25%;top:25%}.p2{left:60%;top:45%}.p3{left:45%;top:72%}.loginpage{min-height:600px;display:grid;place-items:center}.loginbox{width:min(420px,100%);padding:32px;background:#151718;border:1px solid #393229;border-radius:24px}.field{margin-top:17px}.field label{display:block;color:#888;font-size:8px;letter-spacing:2px;margin-bottom:7px}.field input{width:100%;padding:14px;background:#090a0b;border:1px solid #393229;border-radius:12px;color:white}footer{border-top:1px solid #393229;padding:25px 6%;display:flex;justify-content:space-between;color:#777;font-size:10px}
+@media(max-width:850px){nav{display:none}.quick,.events,.grid3{grid-template-columns:repeat(2,1fr)}.livegrid{grid-template-columns:1fr}.slide.active{grid-template-columns:1fr}.info{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.quick,.events,.grid3,.rounds{grid-template-columns:1fr}.wrap{padding:0 18px}.hero h1{font-size:62px}.head{display:block}h2{font-size:35px}.slide{padding:18px}.ad{height:185px}.stats{grid-template-columns:1fr 1fr}.info{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header><div class="logo" onclick="home()">INFLORÉ<small>FEST DAY COMPANION</small></div><nav><span onclick="home()">HOME</span><span onclick="eventsPage()">EVENTS</span><span onclick="foodPage()">FOOD</span><span onclick="mapPage()">MAP</span><span onclick="updatesPage()">UPDATES</span><span onclick="resultsPage()">RESULTS</span></nav><button class="staff" onclick="login()">STAFF LOGIN</button></header>
+<main id="app"></main><footer><b>INFLORÉ '26</b><span id="connectionStatus">Live data: connecting…</span></footer>
+<script>
+/* LIVE DATA: paste your Apps Script /exec URL here */
+const LIVE_API_URL = "https://script.google.com/macros/s/AKfycbyBVgs9gWhdbhfEfTQYoP13ainFLWinIFigc2t-skqQhSar6R-0OPmrdZe9ATwUJb1k/exec";
+let LIVE_DATA = {EVENTS:[],ROUNDS:[],FOOD:[],UPDATES:[],RESULTS:[]};
+let liveReady = false;
+
+async function loadLiveData(){
+  if(!LIVE_API_URL || LIVE_API_URL.includes("PASTE_YOUR_APPS_SCRIPT")){
+    setConnection("Live data: add Apps Script URL");
+    return;
+  }
+  try{
+    const r=await fetch(LIVE_API_URL,{cache:"no-store"});
+    if(!r.ok) throw new Error("HTTP "+r.status);
+    LIVE_DATA=await r.json();
+    liveReady=true;
+    ev=getEvents();
+    setConnection("Live data: connected");
+    refreshLivePage();
+  }catch(err){
+    setConnection("Live data: offline");
+    console.error("INFLORÉ live data error:",err);
+  }
+}
+function setConnection(text){
+  const el=document.getElementById("connectionStatus");
+  if(el) el.textContent=text;
+}
+function roundsFor(name){
+  return (LIVE_DATA.ROUNDS||[]).filter(r=>String(r["Event Name"]||"").trim().toLowerCase()===String(name).trim().toLowerCase());
+}
+function eventMeta(name){
+  return (LIVE_DATA.EVENTS||[]).find(e=>String(e["Event Name"]||"").trim().toLowerCase()===String(name).trim().toLowerCase())||{};
+}
+function statusOf(s){return String(s||"").trim().toUpperCase();}
+function liveSummary(name){
+  const rows=roundsFor(name);
+  const live=rows.find(r=>statusOf(r.Status)==="LIVE");
+  const delayed=rows.find(r=>statusOf(r.Status)==="DELAYED");
+  const upcoming=rows.find(r=>statusOf(r.Status)==="UPCOMING");
+  const row=live||delayed||upcoming||rows[0]||{};
+  return {status:live?"LIVE":delayed?"DELAYED":"UPCOMING",row};
+}
+function getEvents(){
+  if(!liveReady || !(LIVE_DATA.EVENTS||[]).length) return [
+    ["Best Manager",5,"LIVE",2,"10:30 AM","Auditorium"],
+    ["Best Management Team",3,"UPCOMING",1,"11:00 AM","Seminar Hall 2"],
+    ["Marketing Game",3,"LIVE",2,"10:30 AM","Seminar Hall 1"],
+    ["Finance Game",4,"DELAYED",1,"11:15 AM","Room 204"],
+    ["HR Game",4,"UPCOMING",1,"11:30 AM","Room 205"],
+    ["Operations Game",3,"UPCOMING",1,"12:00 PM","Room 206"]
+  ];
+  return LIVE_DATA.EVENTS.map(x=>{
+    const name=String(x["Event Name"]||"");
+    const rows=roundsFor(name), sm=liveSummary(name), idx=Math.max(0,rows.indexOf(sm.row));
+    return [name,rows.length,sm.status,idx+1,String(sm.row["Time"]||sm.row["Start Time"]||""),String(sm.row["Venue"]||"")];
+  });
+}
+function refreshLivePage(){
+  const h=location.hash;
+  if(h.startsWith("#event-")) eventDetail(Number(h.split("-")[1]),false);
+  else if(h==="#events") eventsPage(false);
+  else if(h==="#food") foodPage(false);
+  else if(h==="#updates") updatesPage(false);
+  else if(h==="#results") resultsPage(false);
+  else home();
+}
+
+const A=document.getElementById("app"),sponsors=["GOLD PARTNER","POWERED BY","OFFICIAL PARTNER","EVENT PARTNER","HOSPITALITY PARTNER","MEDIA PARTNER","TECH PARTNER","ASSOCIATE PARTNER","SUPPORTING PARTNER","COMMUNITY PARTNER"];let si=0,timer;
+function sponsorHTML(){return `<section><div class="head"><div><div class="ey">OUR PARTNERS</div><h2>INFLORÉ '26 Sponsors</h2></div><p class="muted">10 sponsor slides • 4 seconds each</p></div><div class="sponsor"><div class="bars">${sponsors.map((_,i)=>`<span class="bar" id="bar${i}"><i></i></span>`).join("")}</div>${sponsors.map((x,i)=>`<div class="slide ${i===0?"active":""}" id="slide${i}"><div class="ad"><div><strong>SPONSOR ${i+1}</strong><span>${x}</span></div></div><div><div class="ey">SPONSOR ${String(i+1).padStart(2,"0")} / 10</div><h3>${x}</h3><p>Replace this sample area with the sponsor's actual advertisement creative.</p><div class="offer">SPECIAL OFFER • FOR INFLORÉ PARTICIPANTS</div></div></div>`).join("")}<div class="snav"><button onclick="prevSponsor()">← PREVIOUS</button><span id="count">1 / 10 • AUTO</span><button onclick="nextSponsor()">NEXT →</button></div></div></section>`}
+function showSponsor(n){si=(n+10)%10;document.querySelectorAll(".slide").forEach(x=>x.classList.remove("active"));document.getElementById("slide"+si).classList.add("active");document.querySelectorAll(".bar").forEach((x,i)=>{x.classList.remove("active","done");if(i<si)x.classList.add("done");if(i===si)x.classList.add("active")});document.getElementById("count").textContent=(si+1)+" / 10 • AUTO";clearTimeout(timer);timer=setTimeout(()=>showSponsor(si+1),4000)}
+function nextSponsor(){showSponsor(si+1)}function prevSponsor(){showSponsor(si-1)}
+function home(){clearTimeout(timer);history.replaceState({page:"home"},"","#home");A.innerHTML=`<div class="hero"><div><div class="ey">WELCOME TO INFLORÉ '26</div><h1>FEST DAY</h1><p>Your guide to events, food and the campus.</p><div class="red"></div><button class="btn" onclick="document.getElementById('quick').scrollIntoView({behavior:'smooth'})">EXPLORE</button></div></div><div class="wrap">${sponsorHTML()}<section id="quick"><div class="head"><div><div class="ey">START HERE</div><h2>What do you need?</h2></div><p class="muted">Three simple actions for participants arriving through the QR code.</p></div><div class="quick"><button onclick="eventsPage()"><b>01</b><h3>FIND MY EVENT</h3><p>Rounds, timing, status and venue.</p></button><button onclick="foodPage()"><b>02</b><h3>FOOD & STALLS</h3><p>See what's available at each food centre.</p></button><button onclick="mapPage()"><b>03</b><h3>CAMPUS MAP</h3><p>Find venues and key locations.</p></button></div></section><section><div class="head"><div><div class="ey">RIGHT NOW</div><h2>Happening Now</h2></div></div><div class="livegrid"><div class="live"><div class="green">● LIVE NOW • ROUND 2</div><h3>Best Manager</h3><p class="muted">Currently underway</p><p>📍 Auditorium • ⏱ 10:30 AM</p><button class="staff" onclick="eventDetail(0)">VIEW EVENT →</button></div><div class="nextstack"><div class="next"><div class="ey">UP NEXT</div><h3>Best Management Team</h3><div class="gold">Round 1 • 11:00 AM</div><p class="muted">📍 Seminar Hall 2</p></div><div class="next"><div class="ey">UP NEXT</div><h3>Finance Game</h3><div class="gold">Round 1 • 11:15 AM</div><p class="muted">📍 Room 204</p></div></div></div></section><section><div class="ey">ABOUT INFLORÉ</div><h2>The Scale Behind the Show</h2><p class="muted">A large-scale fest coordinated across multiple events and venues.</p><div class="stats"><div class="stat"><strong>2</strong><span>DAYS</span></div><div class="stat"><strong>15+</strong><span>EVENTS</span></div><div class="stat"><strong>24+</strong><span>VENUES</span></div></div></section></div>`;showSponsor(0);scrollTo(0,0)}
+let ev=getEvents();
+function eventsPage(push=true){if(push)history.pushState({page:"events"},"","#events");A.innerHTML=`<section class="wrap"><div class="ey">EVENT DAY</div><h2>Find Your Event</h2><p class="muted">Select an event to see its details.</p><input class="search" placeholder="Search event..." oninput="filterEvents(this.value)"><div class="events">${ev.map((e,i)=>`<div class="event" data-name="${e[0].toLowerCase()}" onclick="eventDetail(${i})"><b style="color:${e[2]=="LIVE"?"#2db66e":e[2]=="DELAYED"?"#e28b32":"#d7a63e"};font-size:9px">${e[2]}</b><h3>${e[0]}</h3><p>Round ${e[3]} of ${e[1]}</p><p>⏱ ${e[4]} • 📍 ${e[5]}</p><span class="view">VIEW →</span></div>`).join("")}</div></section>`;scrollTo(0,0)}
+function filterEvents(q){q=q.toLowerCase();document.querySelectorAll(".event").forEach(x=>x.style.display=x.dataset.name.includes(q)?"block":"none")}
+function eventDetail(i,push=true){
+  if(push)history.pushState({page:"event",i},"","#event-"+i);
+  const e=getEvents()[i]; if(!e){home();return;}
+  const name=e[0], meta=eventMeta(name), rows=roundsFor(name);
+  const data=rows.length?rows:Array.from({length:e[1]},(_,r)=>({
+    "Round No.":r+1,"Round Details":"Round "+(r+1),
+    "Status":r+1<e[3]?"Completed":r+1===e[3]?e[2]:"Upcoming",
+    "Date":"Fest Day","Time":r+1===e[3]?e[4]:"To be announced",
+    "Venue":r+1===e[3]?e[5]:"To be announced"
+  }));
+  A.innerHTML=`<section class="wrap"><div class="ey" style="cursor:pointer" onclick="home()">← BACK TO HOME</div>
+  <div class="ey" style="margin-top:30px">${e[2]}</div><h1 style="font:700 clamp(52px,7vw,80px) Georgia">${name}</h1>
+  <div class="info">
+  <div><label>DATE</label><b>${meta["Date"]||"Fest Day"}</b></div>
+  <div><label>REGISTRATION FEE</label><b>${meta["Registration Fee"]||"Already Registered"}</b></div>
+  <div><label>PRIZE POOL</label><b>${meta["Prize Pool"]||"—"}</b></div>
+  <div><label>FACULTY COORDINATOR</label><b>${meta["Faculty Coordinator"]||"—"}</b></div>
+  <div><label>EVENT COORDINATOR</label><b>${meta["Event Coordinator"]||"—"}</b></div>
+  <div><label>GUIDELINES</label><b>${meta["Guidelines"]||"See event guidelines"}</b></div>
+  </div><div class="ey">ROUND SCHEDULE</div><h2>Rounds</h2>
+  <div class="rounds">${data.map((r,idx)=>`<div class="round"><h3>Round ${r["Round No."]||idx+1}</h3>
+  <p class="muted">${r["Round Details"]||""}</p>
+  <div class="row"><label>STATUS</label><span>${r["Status"]||"Upcoming"}</span></div>
+  <div class="row"><label>DATE</label><span>${r["Date"]||"Fest Day"}</span></div>
+  <div class="row"><label>TIME</label><span>${r["Time"]||r["Start Time"]||"To be announced"}</span></div>
+  <div class="row"><label>VENUE</label><span>${r["Venue"]||"To be announced"}</span></div></div>`).join("")}</div></section>`;
+  scrollTo(0,0);
+}
+
+function foodPage(push=true){if(push)history.pushState({page:"food"},"","#food");A.innerHTML=`<section class="wrap"><div class="ey">FEST DAY FOOD</div><h2>Food & Stalls</h2><div class="grid3"><div class="food"><div class="open">● OPEN NOW</div><h3>Food Centre 1</h3><p>Campus Café</p><p>Burgers • Fries • Cold Drinks</p></div><div class="food"><div class="open">● OPEN NOW</div><h3>Food Centre 2</h3><p>Food Court</p><p>Meals • Wraps • Coffee</p></div><div class="food"><h3>Food Centre 3</h3><p>Snack Hub</p><p>Availability will update live.</p></div></div></section>`;scrollTo(0,0)}
+function mapPage(push=true){if(push)history.pushState({page:"map"},"","#map");A.innerHTML=`<section class="wrap"><div class="ey">CAMPUS NAVIGATION</div><h2>Campus Map</h2><p class="muted">Your actual college map can be inserted later.</p><div class="mapbox"><div class="map"><i class="pin p1"></i><i class="pin p2"></i><i class="pin p3"></i></div></div></section>`;scrollTo(0,0)}
+function updatesPage(push=true){if(push)history.pushState({page:"updates"},"","#updates");A.innerHTML=`<section class="wrap"><div class="ey">LIVE COMMUNICATION</div><h2>Recent Updates</h2><div class="update"><b>10:45 AM • VENUE CHANGE</b><p>Marketing Game moved to Seminar Hall 3.</p></div><div class="update" style="margin-top:12px"><b>10:30 AM • EVENT STATUS</b><p>Marketing Game Round 2 is now live.</p></div></section>`;scrollTo(0,0)}
+function resultsPage(push=true){if(push)history.pushState({page:"results"},"","#results");A.innerHTML=`<section class="wrap"><div class="ey">FINALS</div><h2>Results</h2><div class="grid3"><div class="result"><div class="ey">ANNOUNCED</div><h3>Business Quiz</h3><p>Winner: Team Alpha</p></div><div class="result"><div class="ey">ANNOUNCED</div><h3>Ad Mad</h3><p>Winner: Team Zenith</p></div><div class="result"><div class="ey">AWAITING</div><h3>Best Manager</h3><p>Results will appear after final round.</p></div></div></section>`;scrollTo(0,0)}
+function login(push=true){if(push)history.pushState({page:"login"},"","#login");A.innerHTML=`<section class="loginpage wrap"><div class="loginbox"><div class="ey">AUTHORIZED STAFF</div><h2>Staff Login</h2><div class="field"><label>USER ID</label><input placeholder="Enter user ID"></div><div class="field"><label>PASSWORD</label><input type="password" placeholder="Enter password"></div><button class="btn" style="width:100%;margin-top:22px">LOGIN</button><div class="ey" style="margin-top:20px;cursor:pointer" onclick="home()">← PUBLIC HOME</div></div></section>`;scrollTo(0,0)}
+window.addEventListener("popstate",()=>{const h=location.hash;if(h.startsWith("#event-"))eventDetail(Number(h.split("-")[1]),false);else if(h=="#events")eventsPage(false);else if(h=="#food")foodPage(false);else if(h=="#map")mapPage(false);else if(h=="#updates")updatesPage(false);else if(h=="#results")resultsPage(false);else if(h=="#login")login(false);else home()});home();
+loadLiveData();
+setInterval(loadLiveData,20000);
+</script>
+</body></html>
